@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hin-check"
+version = "0.1.0"
+description = "Check one saved 12-character hull identification number offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["hin", "hull", "boat", "serial", "month", "year", "offline"]
+
+[project.scripts]
+hin-check = "hin_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/hin-check"
+Issues = "https://github.com/bde-labs/hin-check/issues"
+
+[tool.setuptools]
+packages = ["hin_check"]
